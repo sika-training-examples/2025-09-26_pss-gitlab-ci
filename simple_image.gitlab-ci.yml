@@ -34,7 +34,7 @@ deploy dev:
   when: manual
   script:
     - |
-      slr gitlab-update-file \
+      slu gitlab update-file \
         --gitlab-url https://gitlab.sikalabs.com \
         --token $ARGOCD_COMMITTER_TOKEN \
         --project-id $ARGOCD_APPS_PROJECT_ID \
@@ -50,7 +50,7 @@ deploy prod:
   when: manual
   script:
     - |
-      slr gitlab-update-file \
+      slu gitlab update-file \
         --gitlab-url https://gitlab.sikalabs.com \
         --token $ARGOCD_COMMITTER_TOKEN \
         --project-id $ARGOCD_APPS_PROJECT_ID \
