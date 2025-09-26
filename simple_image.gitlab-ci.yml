@@ -43,7 +43,7 @@ deploy dev:
         --content "image: $IMAGE" \
         --committer-email "pss-ci-bot@gitlab.sikalabs.io" \
         --committer-name "[bot] pss-ci-bot" \
-        --commit-message "[auto] feat: $CI_DEPLOY_USER: Update image using CI in $IMAGE_VALUES_FILE_DEV"
+        --commit-message "[auto] feat: $GITLAB_USER_LOGIN: Update image using CI in $IMAGE_VALUES_FILE_DEV"
 
 deploy prod:
   stage: deploy prod
@@ -59,4 +59,4 @@ deploy prod:
         --content "image: $IMAGE" \
         --committer-email "pss-ci-bot@gitlab.sikalabs.io" \
         --committer-name "[bot] pss-ci-bot" \
-        --commit-message "[auto] feat: $CI_DEPLOY_USER: Update image using CI in $IMAGE_VALUES_FILE_PROD"
+        --commit-message "[auto] feat: $GITLAB_USER_LOGIN: Update image using CI in $IMAGE_VALUES_FILE_PROD"
